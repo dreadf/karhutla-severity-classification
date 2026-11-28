@@ -1,0 +1,14 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# Datasets (excluded from repo)
+*.csv
+*.xlsx
+*.zip
+data/
+
+# macOS
+.DS_Store
